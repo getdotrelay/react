@@ -1,6 +1,6 @@
 {
   "name": "@getdotrelay/react",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "React bindings for Relay analytics — one component, cookie-less pageviews.",
   "license": "MIT",
   "type": "module",
