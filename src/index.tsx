@@ -25,6 +25,7 @@ export function RelayAnalytics({
   respectDNT,
   autoTrack = true,
   autoWhatsApp,
+  excludePaths,
 }: RelayAnalyticsProps) {
   const configRef = useRef({
     websiteId,
@@ -33,8 +34,17 @@ export function RelayAnalytics({
     respectDNT,
     autoTrack,
     autoWhatsApp,
+    excludePaths,
   });
-  configRef.current = { websiteId, host, domains, respectDNT, autoTrack, autoWhatsApp };
+  configRef.current = {
+    websiteId,
+    host,
+    domains,
+    respectDNT,
+    autoTrack,
+    autoWhatsApp,
+    excludePaths,
+  };
 
   useEffect(() => {
     const config = configRef.current;
@@ -67,3 +77,9 @@ export function useRelay(): {
 
 export { destroy, init, pageview, track };
 export type { RelayTracker, RelayTrackerConfig };
+
+declare global {
+  interface Window {
+    relay?: RelayTracker;
+  }
+}

@@ -76,6 +76,7 @@ function UpgradeButton() {
 | `respectDNT` | `boolean` | `false` | Honor browser DNT and GPC |
 | `autoTrack` | `boolean` | `true` | Initial pageview + SPA navigation |
 | `autoWhatsApp` | `boolean` | `false` | Auto-track WhatsApp link clicks |
+| `excludePaths` | `string[]` | — | Path prefixes whose pageviews are dropped |
 
 ## License
 
